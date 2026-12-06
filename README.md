@@ -67,7 +67,7 @@ Los datos se generan desde [`plugins.json`](./plugins.json). La fecha correspond
 | **PoseidonHD2** | Series, Películas | 25/11/2026 |
 | **SeriesKao** | Series, Películas, Doramas | 25/11/2026 |
 | **SoloLatino** | Series, Películas, Anime | 25/11/2026 |
-| **TvCable** | TV en vivo | 24/11/2026 |
+| **TvCable** | TV en vivo | 25/11/2026 |
 | **VerAnime** | Anime, Películas de anime | 25/11/2026 |
 <!-- RBK_PROVIDERS_END -->
 
