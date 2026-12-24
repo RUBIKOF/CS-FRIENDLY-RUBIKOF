@@ -57,7 +57,7 @@ Los datos se generan desde [`plugins.json`](./plugins.json). La fecha correspond
 | Extensión | Contenido declarado | Última actualización |
 |:--|:--|:--:|
 | **AnimeFenix** | Anime, Películas de anime, OVA | 16/12/2026 |
-| **CineCalidad** | Series, Películas, Anime | 16/12/2026 |
+| **CineCalidad** | Series, Películas, Anime | 24/12/2026 |
 | **DoramasFlix** | Series, Películas, Doramas | 16/12/2026 |
 | **DoramasMoon** | Series, Películas, Doramas | 16/12/2026 |
 | **Gnula** | Películas | 16/12/2026 |
