@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww1.animefenix.vip/&size=32",
-    "fileHash": "sha256-9fed7308363f3ce8c44b17ff9e6bb19371a5bafafe900796586e2dd85ec0b14d",
+    "fileHash": "sha256-0fce1aa7d4c0359716c49e0a6a31681f902f27622604b7d16e8a2f88cbd8a1b3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 379569,
+    "fileSize": 384324,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -15,14 +15,14 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "AnimeFenix",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/AnimeFenix.cs3",
     "name": "AnimeFenix"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cinecalidad.org/&size=32",
-    "fileHash": "sha256-1ee6b991b2ab9006d150dfcbc4c3c00d2514031357036a639d4222e294b16bf7",
+    "fileHash": "sha256-38b516b5b03c25ef1486e993927070e99c367b8ccedffbb5255c7b61ac308f83",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
     "fileSize": 387683,
@@ -36,17 +36,17 @@
       "Movie",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "CineCalidad",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/CineCalidad.cs3",
     "name": "CineCalidad"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://doramasflix.in/&size=32",
-    "fileHash": "sha256-8f52d5508ca971c9e18829706259c3226a26f8fe60063ef4273c22924534f8b3",
+    "fileHash": "sha256-829e624bcf5b5e36382cce764f2625070387ade8d143eddc13914b8e74e9c2fe",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 386807,
+    "fileSize": 391458,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -57,17 +57,17 @@
       "Movie",
       "AsianDrama"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DoramasFlix",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/DoramasFlix.cs3",
     "name": "DoramasFlix"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://doramasmoon.com/&size=32",
-    "fileHash": "sha256-837ed3e6bde50be9390402a01c975102f87d5674cf30b170d6cf188f26aebd6a",
+    "fileHash": "sha256-c0e82f08ad67fa02c38d0011d2c5dcf12e9057ff7ad8367d32a849ef1ed8bc7f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 387203,
+    "fileSize": 392092,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -78,17 +78,17 @@
       "Movie",
       "AsianDrama"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DoramasMoon",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/DoramasMoon.cs3",
     "name": "DoramasMoon"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ver.gnula.one/&size=32",
-    "fileHash": "sha256-52700224629346b3c055b3f92d74b127946d3bd1beff215887bfa027978318fd",
+    "fileHash": "sha256-3b87b1b6bd857cbad9c77d43e73304927ac9fe96ba56d46376d6c2dd40851537",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 375155,
+    "fileSize": 379754,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -97,17 +97,17 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Gnula",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/Gnula.cs3",
     "name": "Gnula"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww1.henaojara.net/&size=32",
-    "fileHash": "sha256-50abb9170d7367af3ec78ccbd0aec8ba031fe528ed0ece1364ade2ce4856e6f1",
+    "fileHash": "sha256-0f40bbd2e54a94bf55fa36f2bc1ae78827a62bf6c8616072c4feb126b105850b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 378293,
+    "fileSize": 383189,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -118,17 +118,17 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Henaojara",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/Henaojara.cs3",
     "name": "Henaojara"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://lamovie.org/&size=32",
-    "fileHash": "sha256-f9c09999891c0243c35463e1c637056f40e696210cfc553392605c962e3ab1bc",
+    "fileHash": "sha256-f6fae39c02e3dd86e38cc07d638b63f721b7b3f5ebf68248069cbee4ea2d41af",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 380659,
+    "fileSize": 385400,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -139,17 +139,17 @@
       "Movie",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "LaMovie",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/LaMovie.cs3",
     "name": "LaMovie"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pelisjuanita.com/&size=32",
-    "fileHash": "sha256-0091c60cd88e4d85ab32b2bee3cac2929918dc1f1d19e8e00014b5dcbfb87e76",
+    "fileHash": "sha256-9fa99932e07ae177f832c9c2cb44510f137286904ee0ed3070bb24c6a8a0012a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 391830,
+    "fileSize": 396361,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -160,17 +160,17 @@
       "Movie",
       "AsianDrama"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "PelisJuanita",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/PelisJuanita.cs3",
     "name": "PelisJuanita"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.poseidonhd2.co/&size=32",
-    "fileHash": "sha256-71e899db3984c0b1476e9360b6b552eaa249637d6118de937e0c7c5f22569e7b",
+    "fileHash": "sha256-df2371150c97bad3accd81da1b5a78349a252e9ce0f1a07dd2dcfbb2207777c6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 377612,
+    "fileSize": 382519,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -180,17 +180,17 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "PoseidonHD2",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/PoseidonHD2.cs3",
     "name": "PoseidonHD2"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://serieskao.top/&size=32",
-    "fileHash": "sha256-66e0fbfef77196505b0016a2fef51e2c2bb7143d80ea500e9576ecf59e11f72a",
+    "fileHash": "sha256-2bb43ed45343697f16f0b4e435c5794b54ff188d27dabbced77147db6180cbc9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 375696,
+    "fileSize": 380626,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -201,17 +201,17 @@
       "Movie",
       "AsianDrama"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "SeriesKao",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/SeriesKao.cs3",
     "name": "SeriesKao"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sololatino.net/&size=32",
-    "fileHash": "sha256-9e29edef1cd0f36ab76c4ad1eae8c4e7b3dbb42b37048e58c0eac5c497968326",
+    "fileHash": "sha256-905f3c68f1e6960e485140241fc24b6603099cb955a3766c474fdd15cd7fe1e1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 416697,
+    "fileSize": 421351,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -222,7 +222,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "SoloLatino",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/SoloLatino.cs3",
     "name": "SoloLatino"
@@ -248,10 +248,10 @@
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://verani.me/&size=32",
-    "fileHash": "sha256-6097448f03ca71c267d007406e8adcbf54f0a63e23630163eb3cfab2fb4b3dd0",
+    "fileHash": "sha256-17a9ffe5f60c70bade74b773fcd5300f39ec062c3aac38cbb90f03d20f8914f6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RUBIKOF/CS-FRIENDLY-RUBIKOF",
-    "fileSize": 386843,
+    "fileSize": 391769,
     "status": 1,
     "language": "mx",
     "authors": [
@@ -261,7 +261,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "VerAnime",
     "url": "https://raw.githubusercontent.com/RUBIKOF/CS-FRIENDLY-RUBIKOF/main/VerAnime.cs3",
     "name": "VerAnime"
